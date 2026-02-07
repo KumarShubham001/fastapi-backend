@@ -1,6 +1,6 @@
 Create and activate a virtual environment.
 Windows (PowerShell)
-uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+.venv\Scripts\activate
 
 
 macOS/Linux
@@ -20,5 +20,5 @@ Open the API docs at http://127.0.0.1:8000/docs.
 Run tests:
 
 From the terminal:
-pytest
+pytest -q
 
